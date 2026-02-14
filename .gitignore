@@ -1,0 +1,20 @@
+# CMake build directory
+/build/
+/out/
+
+# Visual Studio files
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.suo
+*.user
+*.json
+
+# Executables and libraries
+*.exe
+*.dll
+*.lib
+*.so
+
+# Other temporary files
+*~
